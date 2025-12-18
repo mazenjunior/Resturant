@@ -1,0 +1,916 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+a
+{
+    text-decoration: none;
+    color: inherit;
+}
+
+.arrow
+{
+    position: fixed;
+    background-color: peru;
+    z-index: 3;
+    right: 10px;
+    bottom: 10px;
+    padding: 25px;
+    border-radius: 50%;
+}
+
+nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 40px;
+    position: fixed;
+    width: 100%;
+   
+}
+
+@media screen  {
+    
+}
+nav a img
+{
+    width: 70px;
+}
+
+nav ul
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    color: white;
+}
+nav ul li
+{
+      transition: 5s; 
+
+   
+}
+nav ul li:hover
+{
+ color: green;  
+}
+
+/* -----------------------------------Main Section------------------------- */
+
+main
+{
+    background-image: url(images/home_bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
+main .overlay
+{
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    width: 100%;
+    color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+   
+}
+main .overlay h1
+{
+    font-size: 50px;
+    text-align: center;
+    text-transform: uppercase;
+}
+main .overlay h1 span
+{
+    color: goldenrod;
+}
+main .overlay button
+{
+    background-color: transparent;
+    border: 1px white solid;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* About */
+.history
+{
+ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 0;
+}
+.history h2
+{
+    font-size: xx-large;
+}
+.history-contant
+{
+    width: 100%;
+  
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    margin-top: 15px;
+    flex-wrap: wrap-reverse;
+}
+.history-text
+{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: baseline;
+    
+}
+.history-text p
+{
+    font-size: larger;
+}
+
+.history-text button
+{
+    background-color: black;
+    padding: 15px  25px;
+    color: white;
+    border-radius: 7px;
+    border: none;
+
+   
+    transition:all   1s ease-in;
+
+    }
+.history-text button:hover
+{
+    background-color: blue;
+}
+
+.history-contant img
+{
+   width: 500px;
+   
+}
+
+
+/* offers */
+.offers
+{
+   display: flex;
+   flex-direction: column;
+   justify-content: start;
+   align-items: center;
+   padding-top: 50px;
+    gap: 10px;
+    background-image: url("./images/offer-background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    color: white;
+}
+
+.offers h2{
+    text-align: center;
+    font-size: 46px;
+    color: goldenrod;
+}
+.menu
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+
+    
+}
+.items
+{
+    background-color: blueviolet;
+}
+.item
+{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+}
+.item img{
+    width: 150px;
+    
+}
+.item span{
+    color: orange;
+}
+
+.item p{
+    
+text-align: center;}
+
+/* --------OUR SPICIAL MENU ------- */
+
+.menu22{
+    background-color: chartreuse;
+    margin-top: 30px;
+}
+
+.men2{
+    background-color: blue;
+    text-align: center;
+    
+    
+
+}
+.men2 h2{
+    padding-bottom: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.men2 p{
+    padding-bottom: 30px;
+}
+.items2{
+    background-color: red;
+    display: flex;
+    width: fit-content;
+    border: 5px solid rgba(15, 15, 15, 0.911);
+
+}
+.items2 h4{
+    padding-bottom: 10px;
+    padding-left: 5px;
+    display: flex;
+}
+.items2 span{
+   
+    color: goldenrod;
+    padding-left: 350px;
+}
+
+
+.item2 img{
+    background-color: blueviolet;
+    width: 90%;
+}
+.text-menu{
+    background-color: aqua;
+    
+}
+.text-menu p{
+    color: rgba(0, 0, 0, 0.76)
+}
+hr{
+    margin-bottom: 10px;
+}*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+a
+{
+    text-decoration: none;
+    color: inherit;
+}
+
+.arrow
+{
+    position: fixed;
+    background-color: peru;
+    z-index: 3;
+    right: 10px;
+    bottom: 10px;
+    padding: 25px;
+    border-radius: 50%;
+}
+
+nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 40px;
+    position: fixed;
+    width: 100%;
+   
+}
+
+@media screen  {
+    
+}
+nav a img
+{
+    width: 70px;
+}
+
+nav ul
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    color: white;
+}
+nav ul li
+{
+      transition: 5s; 
+
+   
+}
+nav ul li:hover
+{
+ color: green;  
+}
+
+/* -----------------------------------Main Section------------------------- */
+
+main
+{
+    background-image: url(images/home_bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
+main .overlay
+{
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    width: 100%;
+    color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+   
+}
+main .overlay h1
+{
+    font-size: 50px;
+    text-align: center;
+    text-transform: uppercase;
+}
+main .overlay h1 span
+{
+    color: goldenrod;
+}
+main .overlay button
+{
+    background-color: transparent;
+    border: 1px white solid;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* About */
+.history
+{
+ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 0;
+}
+.history h2
+{
+    font-size: xx-large;
+}
+.history-contant
+{
+    width: 100%;
+  
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    margin-top: 15px;
+    flex-wrap: wrap-reverse;
+}
+.history-text
+{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: baseline;
+    
+}
+.history-text p
+{
+    font-size: larger;
+}
+
+.history-text button
+{
+    background-color: black;
+    padding: 15px  25px;
+    color: white;
+    border-radius: 7px;
+    border: none;
+
+   
+    transition:all   1s ease-in;
+
+    }
+.history-text button:hover
+{
+    background-color: blue;
+}
+
+.history-contant img
+{
+   width: 500px;
+   
+}
+
+
+/* offers */
+.offers
+{
+   display: flex;
+   flex-direction: column;
+   justify-content: start;
+   align-items: center;
+   padding-top: 50px;
+    gap: 10px;
+    background-image: url("./images/offer-background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    color: white;
+}
+
+.offers h2{
+    text-align: center;
+    font-size: 46px;
+    color: goldenrod;
+}
+.menu
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+
+    
+}
+.items
+{
+    background-color: blueviolet;
+}
+.item
+{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+  
+}
+.item:hover{
+    cursor: pointer;
+    transform: scale(1.01);
+    filter: drop-shadow(0 0 30px rgb(162, 162, 103));
+
+}
+.item img{
+    width: 150px;
+    
+}
+.item span{
+    color: orange;
+}
+
+.item p{
+    
+text-align: center;}
+
+/* --------OUR SPICIAL MENU ------- */
+
+.menu22{
+    background-color: chartreuse;
+    margin-top: 30px;
+}
+
+.men2{
+    background-color: blue;
+    text-align: center;
+    
+    
+
+}
+.men2 h2{
+    padding-bottom: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.men2 p{
+    padding-bottom: 30px;
+}
+.items2{
+    background-color: red;
+    display: flex;
+    width: fit-content;
+    border: 5px solid rgba(15, 15, 15, 0.911);
+
+}
+.items2 h4{
+    padding-bottom: 10px;
+    padding-left: 5px;
+    display: flex;
+}
+.items2 span{
+   
+    color: goldenrod;
+    padding-left: 350px;
+}
+
+
+.item2 img{
+    background-color: blueviolet;
+    width: 90%;
+}
+.text-menu{
+    background-color: aqua;
+    
+}
+.text-menu p{
+    color: rgba(0, 0, 0, 0.76)
+}
+hr{
+    margin-bottom: 10px;
+}
+.menu22 {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.menu22 h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.menu22 p {
+  color: #ccc;
+  margin-bottom: 50px;
+}
+
+.menu-columns {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  width: 80%;
+  margin: auto;
+}
+
+.menu-col {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 45%;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  background-color: #222;
+}
+
+.menu-item img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.menu-info h4 {
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+.menu-info span {
+  color: #d4af37; /* دهبي */
+  font-weight: bold;
+}
+
+.menu-info p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.menu22 hr {
+  border: 0;
+  border-top: 1px solid #444;
+  margin: 8px 0;
+}
+
+.order-btn {
+  margin-top: 70px;
+  padding: 14px 50px;
+  background-color: #d4af37; /* دهبي */
+  color: #000;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background-color: #b8911b;
+  transform: scale(1.05);
+}
+/* ===== SECTION 1: MENU ICONS ===== */
+.menu-icons {
+  background-image: url(images/daytime_bg.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.icon-box {
+  text-align: center;
+}
+
+.icon-box i {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.icon-box h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.icon-box p {
+  font-size: 14px;
+  color: #f8f8f8;
+}
+
+/* ===== SECTION 2: FOOD GALLERY ===== */
+#food-gallery {
+  background-image: url(images/offer-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100%;
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.food-gallery h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 70%;
+  margin: auto;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== SECTION 3: CONTACT ===== */
+.contact-area {
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+    margin: 50px auto;
+    padding: 50px 0;
+    background: #faf8f1;
+}
+
+.left-side {
+    width: 40%;
+}
+
+.left-side h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.left-side p {
+    margin-bottom: 12px;
+    color: #444;
+    font-size: 15px;
+}
+
+.left-side i {
+    color: #d4af37;
+    margin-right: 10px;
+}
+
+/* --- social icons --- */
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-right: 12px;
+    border-radius: 50%;
+    background: #1e1e2e;
+    color: white;
+    font-size: 18px;
+}
+
+.social-icons a:hover {
+    background: #d4af37;
+    color: white;
+}
+
+/* --- form --- */
+.right-side {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.right-side input,
+.right-side textarea {
+    padding: 14px;
+    border: none;
+    background: #e9e9e9;
+    outline: none;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+.right-side textarea {
+    height: 120px;
+}
+
+.right-side button {
+    background: #e4b446;
+    border: none;
+    padding: 12px 0;
+    width: 170px;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.right-side button:hover {
+    background: #c89e32;
+}
+
+
+/* FOOTER */
+footer {
+  background-color: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+}
+/* ===== ADVANCED LIGHTBOX ===== */
+#lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.95);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+.lightbox-content {
+  position: relative;
+  text-align: center;
+}
+
+#lightbox-img {
+  max-width: 90vw;
+  max-height: 80vh;
+  border-radius: 12px;
+  animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+  from {transform: scale(0.85);}
+  to {transform: scale(1);}
+}
+
+/* buttons */
+#lightbox .close,
+#lightbox .prev,
+#lightbox .next {
+  position: absolute;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.3s;
+}
+
+#lightbox .close {
+  top: 20px;
+  right: 30px;
+}
+
+#lightbox .prev {
+  left: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#lightbox .next {
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#lightbox span:hover {
+  color: #d4af37;
+}
+
+/* counter */
+.counter {
+  margin-top: 12px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  #lightbox .prev,
+  #lightbox .next {
+    font-size: 30px;
+  }
+
+  #lightbox .close {
+    font-size: 30px;
+  }
+}

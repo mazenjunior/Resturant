@@ -1,0 +1,155 @@
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: row;
+    padding: 10px;
+    background-color: rgba(0,0,0,0.9);
+  }
+
+  nav a img {
+    width: 55px;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  nav ul li {
+    padding: 5px 8px;
+  }
+}
+
+
+  /* HERO */
+  main {
+    height: 90vh;
+  }
+
+  main .overlay h1 {
+    font-size: 26px;
+    line-height: 1.4;
+  }
+
+  main .overlay p {
+    text-align: center;
+    padding: 0 15px;
+  }
+
+  /* ABOUT */
+  .history-contant {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .history-text,
+  .history-contant img {
+    width: 90%;
+    text-align: center;
+  }
+
+  .history-text {
+    align-items: center;
+  }
+
+  /* OFFERS */
+  .offers {
+    height: auto;
+    padding-bottom: 30px;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .item {
+    width: 100%;
+  }
+
+  /* SPECIAL MENU */
+  .menu-columns {
+    flex-direction: column;
+    width: 90%;
+    gap: 30px;
+  }
+
+  .menu-col {
+    width: 100%;
+  }
+
+  .menu-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .menu-info h4 {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  /* MENU ICONS */
+  .menu-icons {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  /* GALLERY */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    width: 90%;
+  }
+
+  /* CONTACT */
+  .contact-area {
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 15px;
+  }
+
+  .left-side,
+  .right-side {
+    width: 100%;
+  }
+
+  .right-side button {
+    width: 100%;
+  }
+}
+
+/* ================= TABLET ================= */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  nav {
+    padding: 10px 20px;
+  }
+
+  .menu {
+    gap: 20px;
+  }
+
+  .item {
+    width: 30%;
+  }
+
+  .menu-columns {
+    width: 95%;
+    gap: 40px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    width: 85%;
+  }
+
+  .contact-area {
+    gap: 40px;
+  }
+}
